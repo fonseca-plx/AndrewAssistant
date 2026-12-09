@@ -1,0 +1,15 @@
+java: 25.0.5.1+2-1-22.04.1-Ubuntu
+spring-boot: 4.1.3
+spring-ai: 2.0.3
+modelo configurado: gpt-5-mini
+modelo usado: gpt-5-mini-2025-08-07
+tokens (entrada/saída): 42/75
+
+[sistema]
+Você é um assistente que responde em português do Brasil.
+
+[usuário]
+Responda apenas com a palavra olá, em letras minúsculas e sem pontuação.
+
+[resposta]
+olá

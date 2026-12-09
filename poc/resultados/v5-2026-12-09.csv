@@ -1,0 +1,4 @@
+data_hora,criterio,cenario,execucao,modelo,esperado,obtido,aprovado
+2026-12-09T00:18:33,V5,ola-pt-br,1,gpt-5-mini-2025-08-07,olá,olá,sim
+2026-12-09T00:18:36,V5,ola-pt-br,2,gpt-5-mini-2025-08-07,olá,olá,sim
+2026-12-09T00:18:39,V5,ola-pt-br,3,gpt-5-mini-2025-08-07,olá,olá,sim
