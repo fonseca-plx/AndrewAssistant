@@ -1,4 +1,4 @@
-package br.edu.ifrn.VoiceAssistant;
+package br.edu.ifrn.voiceassistant;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
