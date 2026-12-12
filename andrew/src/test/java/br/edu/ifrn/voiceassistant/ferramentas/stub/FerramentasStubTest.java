@@ -13,7 +13,7 @@ import br.edu.ifrn.voiceassistant.ferramentas.ErrorOrigin;
 import br.edu.ifrn.voiceassistant.ferramentas.ToolResult;
 import br.edu.ifrn.voiceassistant.ferramentas.ToolStatus;
 
-/** Stubs da I0 contra os casos de teste do Estudo de Caso v0.4 (seção 10.4), sem chamada à OpenAI. */
+/** Stubs da I0 contra os casos de teste do Estudo de Caso v0.5 (seção 10.4), sem chamada à OpenAI. */
 class FerramentasStubTest {
 
     private static final Sessao U01 = new Sessao("U01");

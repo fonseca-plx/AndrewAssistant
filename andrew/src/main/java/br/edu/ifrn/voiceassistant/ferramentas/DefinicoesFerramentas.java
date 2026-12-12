@@ -3,7 +3,7 @@ package br.edu.ifrn.voiceassistant.ferramentas;
 import java.util.List;
 
 /**
- * Definições das 4 ferramentas do estudo de caso (Estudo de Caso v0.4, seções 5 e 7). Valem para
+ * Definições das 4 ferramentas do estudo de caso (Estudo de Caso v0.5, seções 5 e 7). Valem para
  * qualquer implementação: os stubs da I0 e o adaptador da API real a partir da I1.
  *
  * <p>As descrições são a principal informação que o modelo usa para escolher a ferramenta: dizem o

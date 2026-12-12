@@ -6,7 +6,7 @@ import java.util.List;
 import java.util.Optional;
 
 /**
- * Dados de exemplo do Estudo de Caso v0.4, seção 10, somente leitura. Na I0 os stubs não alteram
+ * Dados de exemplo do Estudo de Caso v0.5, seção 10, somente leitura. Na I0 os stubs não alteram
  * estado; a base restaurável e as regras de negócio são da I1.
  */
 final class BaseFixa {

@@ -57,7 +57,6 @@ public final class ConsultarEmprestimosStub implements Ferramenta {
         if (e.ativo()) {
             m.put("situacao", "ATIVO");
             m.put("em_atraso", BaseFixa.emAtraso(e));
-            // Fora da saída da OP02 no Estudo de Caso v0.4: evita que o modelo calcule o atraso (CC-15).
             m.put("dias_de_atraso", BaseFixa.diasDeAtraso(e, BaseFixa.HOJE));
         } else {
             m.put("data_devolucao", e.dataDevolucao().toString());

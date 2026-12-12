@@ -2,7 +2,7 @@
 
 **Projeto:** TCC — Assistente Conversacional por Voz para Interação com Sistemas de Informação
 
-**Versão:** 0.4 | **Status:** Em elaboração | **Data:** 2026-11-18
+**Versão:** 0.5 | **Status:** Em elaboração | **Data:** 2026-12-12
 
 ## 1. Identificação e propósito
 
@@ -65,6 +65,7 @@ O domínio é uma biblioteca fictícia de pequeno porte, cujo acervo é composto
 
 - exemplares\_disponiveis = total\_exemplares − número de empréstimos ativos do livro;
 - em\_atraso = empréstimo ativo com hoje posterior a data\_prevista\_devolucao (informativo, sem consequência, ver RN07);
+- dias\_de\_atraso = dias corridos entre data\_prevista\_devolucao e hoje (no empréstimo ativo) ou a data\_devolucao (na devolução), e 0 se dentro do prazo;
 - fim da carência = data\_devolucao + 14 dias (ver RN04).
 
 **Invariantes:** 0 ≤ exemplares\_disponiveis ≤ total\_exemplares; no máximo 1 empréstimo ativo por par (usuário, livro); no máximo 3 empréstimos ativos por usuário.
@@ -105,7 +106,8 @@ O domínio é uma biblioteca fictícia de pequeno porte, cujo acervo é composto
 - **Descrição:** lista os empréstimos do usuário da sessão.
 - **Efeito:** leitura. **Confirmação:** não.
 - **Entrada:** situacao (opcional): ATIVOS (padrão), DEVOLVIDOS ou TODOS.
-- **Saída:** emprestimos\_ativos, limite\_emprestimos (3) e uma lista com emprestimo\_id, livro\_id, titulo, data\_emprestimo, data\_prevista\_devolucao, data\_devolucao (quando houver), situacao, em\_atraso e, para devolvidos, novo\_emprestimo\_liberado\_em.
+- **Saída:** emprestimos\_ativos, limite\_emprestimos (3) e uma lista com emprestimo\_id, livro\_id, titulo, data\_emprestimo, data\_prevista\_devolucao, data\_devolucao (quando houver), situacao, em\_atraso e, para ativos, dias\_de\_atraso ou, para devolvidos, novo\_emprestimo\_liberado\_em.
+- **Justificativa de dias\_de\_atraso:** o assistente lê o atraso do resultado, em vez de calculá-lo a partir das datas, de modo que os dados citados venham sempre da ferramenta (RF11; CC-15).
 - **Resultados possíveis:** sucesso; VAZIO (nenhum empréstimo na situação solicitada).
 - **Observação:** também serve para localizar o empréstimo a devolver e para responder perguntas sobre limite e carência.
 
@@ -341,3 +343,4 @@ Nenhuma questão em aberto nesta versão. As questões Q-01 a Q-05 da versão 0.
 | 0.2 | 2026-11-14 | Remoção da operação de verificação de disponibilidade e renumeração das operações (OP01 a OP04); resolução das questões em aberto; inclusão de melhorias futuras. |
 | 0.3 | 2026-11-14 | Inclusão dos cenários conversacionais (seção 10.5, CC-01 a CC-28) e alinhamento com o documento Requisitos do Sistema v2.0. |
 | 0.4 | 2026-11-18 | Inclusão do cenário conversacional CC-29 (mudança de assunto durante tarefa pendente) e alinhamento com o documento Requisitos do Sistema v2.2. |
+| 0.5 | 2026-12-12 | Inclusão de dias\_de\_atraso na saída da OP02 para empréstimos ativos e de sua definição entre os atributos derivados (seção 3.3), decidida na prova de conceito (I0). |
